@@ -66116,6 +66116,14 @@ return [
 		'comments' => [
 		],
 	],
+	'threadedstack.dev' => [
+		'suffix' => 'threadedstack.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'ThreadedStack : https://threadedstack.com',
+			'Submitted by Lance Tipton <abuse@threadedstack.com>',
+		],
+	],
 	'tickets.io' => [
 		'suffix' => 'tickets.io',
 		'type' => 'PRIVATE',
