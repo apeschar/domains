@@ -44619,6 +44619,14 @@ return [
 		'comments' => [
 		],
 	],
+	'1sol.pk' => [
+		'suffix' => '1sol.pk',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'1SOL GLOBAL : https://1sol.ai/',
+			'Submitted by 1SOL GLOBAL <security@1sol.pk>',
+		],
+	],
 	'611.to' => [
 		'suffix' => '611.to',
 		'type' => 'PRIVATE',
@@ -44638,6 +44646,14 @@ return [
 		'suffix' => 'cpserver.com',
 		'type' => 'PRIVATE',
 		'comments' => [
+		],
+	],
+	'abasthan.app' => [
+		'suffix' => 'abasthan.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Abasthan : https://abasthan.com',
+			'Submitted by Dibyendu Saha <psl@abasthan.com>',
 		],
 	],
 	'abyme.dev' => [
@@ -50648,6 +50664,14 @@ return [
 		'comments' => [
 		],
 	],
+	'applippli.site' => [
+		'suffix' => 'applippli.site',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'applippli Inc : https://applippli.co.jp',
+			'Submitted by applippli Inc <soumu@applippli.co.jp>',
+		],
+	],
 	'appspacehosted.com' => [
 		'suffix' => 'appspacehosted.com',
 		'type' => 'PRIVATE',
@@ -50704,6 +50728,14 @@ return [
 		'comments' => [
 			'Aquapal : https://aquapal.net/',
 			'Submitted by Aki Ueno <admin@aquapal.net>',
+		],
+	],
+	'artifen.site' => [
+		'suffix' => 'artifen.site',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Artifen : https://artifen.app',
+			'Submitted by Artifen <contact@artifen.app>',
 		],
 	],
 	'arvanedge.ir' => [
@@ -51156,6 +51188,14 @@ return [
 		'suffix' => 'square7.net',
 		'type' => 'PRIVATE',
 		'comments' => [
+		],
+	],
+	'brainerce.app' => [
+		'suffix' => 'brainerce.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Brainerce : https://brainerce.com',
+			'Submitted by Yosef <info@brainerce.com>',
 		],
 	],
 	'brave.app' => [
@@ -52994,6 +53034,20 @@ return [
 		'comments' => [
 		],
 	],
+	'draftbit.dev' => [
+		'suffix' => 'draftbit.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Draftbit : https://draftbit.com/',
+			'Submitted by Brian Luerssen <help@draftbit.com>',
+		],
+	],
+	'draftbit.page' => [
+		'suffix' => 'draftbit.page',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
 	'drayddns.com' => [
 		'suffix' => 'drayddns.com',
 		'type' => 'PRIVATE',
@@ -53046,6 +53100,14 @@ return [
 		'suffix' => 'tunk.org',
 		'type' => 'PRIVATE',
 		'comments' => [
+		],
+	],
+	'dyn.ninja' => [
+		'suffix' => 'dyn.ninja',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'dyn.ninja : https://dyn.ninja/',
+			'Submitted by Ömer Güven <security@dyn.ninja>',
 		],
 	],
 	'dyndns.biz' => [
@@ -55037,6 +55099,14 @@ return [
 		'comments' => [
 		],
 	],
+	'elf.site' => [
+		'suffix' => 'elf.site',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Elfsight : https://elfsight.com',
+			'Submitted by Vladimir Ivanenko <info@elfsight.com>',
+		],
+	],
 	'emergent.cloud' => [
 		'suffix' => 'emergent.cloud',
 		'type' => 'PRIVATE',
@@ -56190,6 +56260,14 @@ return [
 			'Submitted by Koen Van Isterdael <k.vanisterdael@fermax.be>',
 		],
 	],
+	'ferrite.run' => [
+		'suffix' => 'ferrite.run',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Ferrite : https://ferrite.cloud',
+			'Submitted by Ferrite Security <security@ferrite.run>',
+		],
+	],
 	'fh-muenster.io' => [
 		'suffix' => 'fh-muenster.io',
 		'type' => 'PRIVATE',
@@ -56284,6 +56362,14 @@ return [
 		'suffix' => 'fly.dev',
 		'type' => 'PRIVATE',
 		'comments' => [
+		],
+	],
+	'flypod.page' => [
+		'suffix' => 'flypod.page',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'flypod : https://flypod.dev/',
+			'Submitted by Sergio Serrano <psl@flypod.dev>',
 		],
 	],
 	'e2b.app' => [
@@ -57911,12 +57997,18 @@ return [
 		'comments' => [
 		],
 	],
-	'hidns.co' => [
-		'suffix' => 'hidns.co',
+	'hidns.cc' => [
+		'suffix' => 'hidns.cc',
 		'type' => 'PRIVATE',
 		'comments' => [
 			'HiDNS : https://www.hidoha.net',
 			'Submitted by ifeng <admin@hidoha.net>',
+		],
+	],
+	'hidns.co' => [
+		'suffix' => 'hidns.co',
+		'type' => 'PRIVATE',
+		'comments' => [
 		],
 	],
 	'hidns.vip' => [
@@ -59710,6 +59802,14 @@ return [
 		'comments' => [
 			'Lõhmus Family, The : https://lohmus.me/',
 			'Submitted by Heiki Lõhmus <hostmaster@lohmus.me>',
+		],
+	],
+	'*.loop32.app' => [
+		'suffix' => '*.loop32.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Loop32 : https://loop32.com',
+			'Submitted by Loop32 Ltd <admin@loop32.com>',
 		],
 	],
 	'lovable.app' => [
@@ -62971,6 +63071,14 @@ return [
 		'comments' => [
 		],
 	],
+	'pdaspace.cz' => [
+		'suffix' => 'pdaspace.cz',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'PDAT s.r.o. : https://www.pdat.cz/',
+			'Submitted by PDAT <security@pdat.cz>',
+		],
+	],
 	'mypep.link' => [
 		'suffix' => 'mypep.link',
 		'type' => 'PRIVATE',
@@ -63433,6 +63541,20 @@ return [
 	],
 	'*.qualyhqportal.com' => [
 		'suffix' => '*.qualyhqportal.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'apps.aos.quanticxusercontent.com' => [
+		'suffix' => 'apps.aos.quanticxusercontent.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'QuantiCX : https://quanticx.com',
+			'Submitted by Federico Soldani <security@quanticx.com>',
+		],
+	],
+	'apps.aos.qa.quanticxusercontent.com' => [
+		'suffix' => 'apps.aos.qa.quanticxusercontent.com',
 		'type' => 'PRIVATE',
 		'comments' => [
 		],
@@ -65655,8 +65777,8 @@ return [
 		'comments' => [
 		],
 	],
-	'strw.app' => [
-		'suffix' => 'strw.app',
+	'*.strw.app' => [
+		'suffix' => '*.strw.app',
 		'type' => 'PRIVATE',
 		'comments' => [
 			'Strawberry Browser Inc. : https://strawberrybrowser.com/',
@@ -66428,6 +66550,14 @@ return [
 			'Submitted by Alexis Taylor <security@umso.com>',
 		],
 	],
+	'lifedb.host' => [
+		'suffix' => 'lifedb.host',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Unbound : https://unbound.tools',
+			'Submitted by Nathan Ramia <security@lifedb.host>',
+		],
+	],
 	'uncld.dev' => [
 		'suffix' => 'uncld.dev',
 		'type' => 'PRIVATE',
@@ -66626,6 +66756,14 @@ return [
 		'comments' => [
 			'Virtual-Info : https://www.virtual-info.info/',
 			'Submitted by Adnan RIHAN <hostmaster@v-info.info>',
+		],
+	],
+	'visordeploy.com' => [
+		'suffix' => 'visordeploy.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'VisorDeploy : https://visordeploy.com',
+			'Submitted by Mithun Kumar <support@visordeploy.com>',
 		],
 	],
 	'vistablog.ir' => [
@@ -67071,6 +67209,20 @@ return [
 		'comments' => [
 		],
 	],
+	'myxclade.com' => [
+		'suffix' => 'myxclade.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'xclade Inc. : https://www.xclade.com',
+			'Submitted by xclade Security <security@xclade.com>',
+		],
+	],
+	'api.myxclade.com' => [
+		'suffix' => 'api.myxclade.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
 	'*.xenonconnect.de' => [
 		'suffix' => '*.xenonconnect.de',
 		'type' => 'PRIVATE',
@@ -67131,6 +67283,14 @@ return [
 		'comments' => [
 			'xTool : https://xtool.com',
 			'Submitted by Echo <admin@xtool.com>',
+		],
+	],
+	'*.xver.run' => [
+		'suffix' => '*.xver.run',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'XVer Cloud : https://xver.cloud',
+			'Submitted by XVer Cloud <admin@xver.cloud>',
 		],
 	],
 	'yandexcloud.net' => [
@@ -67289,6 +67449,14 @@ return [
 		'comments' => [
 		],
 	],
+	'zite.so' => [
+		'suffix' => 'zite.so',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Zite : https://zite.com',
+			'Submitted by Zite Team <security@zite.com>',
+		],
+	],
 	'zone.id' => [
 		'suffix' => 'zone.id',
 		'type' => 'PRIVATE',
@@ -67309,6 +67477,14 @@ return [
 		'comments' => [
 			'ZoneABC : https://zoneabc.net',
 			'Submitted by ZoneABC Team <support@zoneabc.net>',
+		],
+	],
+	'zzo.kr' => [
+		'suffix' => 'zzo.kr',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'ZZO : https://zzo.kr/',
+			'Submitted by LightStudio Team <psl@zzo.kr>',
 		],
 	],
 ];
