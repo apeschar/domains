@@ -55169,6 +55169,14 @@ return [
 		'comments' => [
 		],
 	],
+	'ee.cd' => [
+		'suffix' => 'ee.cd',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Ee.cd : https://nic.eecd.cc/',
+			'Submitted by Technarty Operations Team <support@ee.cd>',
+		],
+	],
 	'ipdisk.co.kr' => [
 		'suffix' => 'ipdisk.co.kr',
 		'type' => 'PRIVATE',
@@ -58085,6 +58093,20 @@ return [
 		'comments' => [
 		],
 	],
+	'is.here.io' => [
+		'suffix' => 'is.here.io',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Here Enterprise Inc. : https://www.here.io/',
+			'Submitted by Here Enterprise Inc. <devops@here.io>',
+		],
+	],
+	'here-apps.io' => [
+		'suffix' => 'here-apps.io',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
 	'here.now' => [
 		'suffix' => 'here.now',
 		'type' => 'PRIVATE',
@@ -60298,6 +60320,14 @@ return [
 		'comments' => [
 		],
 	],
+	'lumi.ing' => [
+		'suffix' => 'lumi.ing',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Lumi : https://lumi.new',
+			'Submitted by Lumi Security <security@lumi.ing>',
+		],
+	],
 	'*.lutrausercontent.com' => [
 		'suffix' => '*.lutrausercontent.com',
 		'type' => 'PRIVATE',
@@ -61773,6 +61803,14 @@ return [
 		'comments' => [
 			'Neo : https://www.neo.space',
 			'Submitted by Ankit Kulkarni <devops@co.site>',
+		],
+	],
+	'neolo.app' => [
+		'suffix' => 'neolo.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Neolo : https://www.neolo.com',
+			'Submitted by Neolo <dominios@neolo.com>',
 		],
 	],
 	'cloud.nospamproxy.com' => [
@@ -64741,6 +64779,14 @@ return [
 		'comments' => [
 		],
 	],
+	'*.sbox.sh' => [
+		'suffix' => '*.sbox.sh',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Sandbox.sh : https://sandbox.sh',
+			'Submitted by Easypanel Security <security@sbox.sh>',
+		],
+	],
 	'sandcats.io' => [
 		'suffix' => 'sandcats.io',
 		'type' => 'PRIVATE',
@@ -65656,6 +65702,14 @@ return [
 		'suffix' => 'nx.gw',
 		'type' => 'PRIVATE',
 		'comments' => [
+		],
+	],
+	'on.spaceapp.dev' => [
+		'suffix' => 'on.spaceapp.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'SpaceApp : https://spaceapp.dev',
+			'Submitted by SpaceApp Security <security@spaceapp.dev>',
 		],
 	],
 	'*.apps.grok.bot' => [
@@ -67056,6 +67110,26 @@ return [
 			'Submitted by Danko Aleksejevs <danko@very.lv>',
 		],
 	],
+	'vesence.app' => [
+		'suffix' => 'vesence.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Vesence AB : https://www.vesence.com/',
+			'Submitted by Henrik Hansson <security@vesence.app>',
+		],
+	],
+	'eu.vesence.app' => [
+		'suffix' => 'eu.vesence.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'us.vesence.app' => [
+		'suffix' => 'us.vesence.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
 	'vibekit.page' => [
 		'suffix' => 'vibekit.page',
 		'type' => 'PRIVATE',
@@ -67468,6 +67542,14 @@ return [
 		'comments' => [
 			'Wizard Zines : https://wizardzines.com',
 			'Submitted by Julia Evans <julia@wizardzines.com>',
+		],
+	],
+	'wolkie.dev' => [
+		'suffix' => 'wolkie.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Wolkie : https://wolkie.app',
+			'Submitted by Wolkie Security <security@wolkie.app>',
 		],
 	],
 	'woltlab-demo.com' => [
